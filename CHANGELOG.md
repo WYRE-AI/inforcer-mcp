@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Security
 
+
+- Bump vite to 8.4.3 (via lockfile refresh) to fix CVE-2026-140097 / GHSA-p4f5-76q4-ffq7 in the dev server (WYREAI-2194).
 - HTTP startup refuses to run when `CONDUIT_S2S_SECRET` is empty or a known placeholder. `MCP_ALLOW_INSECURE_DEV=1` is the only bypass, and it binds `127.0.0.1` only.
 - `AUTH_MODE=gateway` requires `X-Inforcer-Region` and `X-Inforcer-API-Key` on each `/mcp` request and does not fall back to `INFORCER_*` environment variables.
 
