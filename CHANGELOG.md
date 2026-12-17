@@ -58,3 +58,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Governance prompt templates: `alignment-review`, `tenant-drift-detail`,
   `identity-posture-check`.
 - Docker image, MCP Registry metadata (`server.json`), and CI workflows.
+
+### Changed
+
+- Release images are now signed with cosign keyless signing (Sigstore, GitHub OIDC), by digest. The release workflow pin moves to `WYRE-AI/reusable-workflows@4c8ca03`, and the caller grants `actions: read` where it was missing. See "Verifying the image" in the README.
+
